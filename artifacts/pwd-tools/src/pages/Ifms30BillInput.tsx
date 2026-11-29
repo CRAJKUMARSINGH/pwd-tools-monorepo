@@ -393,7 +393,7 @@ export default function Ifms30BillInput() {
           display: block;
           margin-bottom: 2px;
           color: #7b2d00;
-          font-size: 0.78rem;
+          font-size: 0.95rem;
           font-weight: 700;
         }
         .ifms-input {
@@ -506,13 +506,13 @@ export default function Ifms30BillInput() {
                             <YesNoSelect id="ifms-bifurcation" hideLabel label="क्या Budget Headwise विभाजन आवश्यक है?" value={form.headWiseBifurcation} onChange={(value) => updateField("headWiseBifurcation", value)} />
 
                             <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "10px", marginTop: "10px" }}>
-                            <button type="button" disabled={exporting !== null} onClick={downloadPdf} style={{ border: "none", borderRadius: "10px", background: "#880e4f", color: "#fff", padding: "12px", fontWeight: 700, cursor: exporting ? "wait" : "pointer", opacity: exporting ? 0.65 : 1 }}>
-                                {exporting === "pdf" ? "Preparing PDF..." : "PDF DOWNLOAD"}
-                            </button>
-                            <button type="button" disabled={exporting !== null} onClick={downloadImage} style={{ border: "2px solid #e67e22", borderRadius: "10px", background: "#fff8e1", color: "#7b2d00", padding: "12px", fontWeight: 700, cursor: exporting ? "wait" : "pointer", opacity: exporting ? 0.65 : 1 }}>
-                                {exporting === "image" ? "Preparing Image..." : "IMAGE DOWNLOAD"}
-                            </button>
-                        </div>
+                                <button type="button" disabled={exporting !== null} onClick={downloadPdf} style={{ border: "none", borderRadius: "10px", background: "#880e4f", color: "#fff", padding: "12px", fontWeight: 700, cursor: exporting ? "wait" : "pointer", opacity: exporting ? 0.65 : 1 }}>
+                                    {exporting === "pdf" ? "Preparing PDF..." : "PDF DOWNLOAD"}
+                                </button>
+                                <button type="button" disabled={exporting !== null} onClick={downloadImage} style={{ border: "2px solid #e67e22", borderRadius: "10px", background: "#fff8e1", color: "#7b2d00", padding: "12px", fontWeight: 700, cursor: exporting ? "wait" : "pointer", opacity: exporting ? 0.65 : 1 }}>
+                                    {exporting === "image" ? "Preparing Image..." : "IMAGE DOWNLOAD"}
+                                </button>
+                            </div>
                         </div>
                     </div>
 
