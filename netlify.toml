@@ -2,7 +2,7 @@
   # Netlify builds the frontend on every push — no need to commit dist files.
   # pnpm is bootstrapped via corepack; NODE_VERSION pins the Node runtime.
   base    = "."
-  command = "corepack enable && pnpm install --frozen-lockfile && pnpm --filter @workspace/pwd-tools build"
+  command = "corepack enable && pnpm install --frozen-lockfile --prod=false && pnpm --filter @workspace/pwd-tools build"
   publish = "artifacts/pwd-tools/dist/public"
 
 [build.environment]
