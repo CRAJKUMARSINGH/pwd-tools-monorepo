@@ -1,14 +1,13 @@
 [build]
-  # dist/public is pre-built and committed (see .gitignore) and Netlify serves
-  # it directly. Keeping the build step empty makes deploys deterministic: a
-  # server-side pnpm/vite build that fails silently freezes the deploy on the
-  # last successful one. To ship a change, rebuild dist locally and commit it.
+  # Netlify builds the frontend on every push — no need to commit dist files.
+  # pnpm is bootstrapped via corepack; NODE_VERSION pins the Node runtime.
   base    = "."
-  command = ""
+  command = "corepack enable && pnpm install --frozen-lockfile && pnpm --filter @workspace/pwd-tools build"
   publish = "artifacts/pwd-tools/dist/public"
 
 [build.environment]
-  NODE_ENV = "production"
+  NODE_VERSION = "22"
+  NODE_ENV     = "production"
 
 [[redirects]]
   from   = "/*"
