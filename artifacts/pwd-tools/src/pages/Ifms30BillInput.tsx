@@ -143,10 +143,10 @@ function BillOutput({ calculation }: { calculation: Ifms30BillCalculation }) {
             }}
         >
             <div>
-                <table style={{ width: "62.5%", borderCollapse: "collapse", tableLayout: "fixed" }}>
+                <table style={{ width: "77%", minWidth: "320px", borderCollapse: "collapse", tableLayout: "fixed" }}>
                     <colgroup>
                         <col />
-                        <col style={{ width: "28.125%" }} />
+                        <col style={{ width: "42%" }} />
                     </colgroup>
                     <thead>
                         <tr>
@@ -188,7 +188,7 @@ function BillOutput({ calculation }: { calculation: Ifms30BillCalculation }) {
                         )}
                     </tbody>
                 </table>
-                <div style={{ width: "62.5%", border: "1px solid #666", borderTop: "none", padding: "8px 10px" }}>
+                <div style={{ width: "77%", border: "1px solid #666", borderTop: "none", padding: "8px 10px" }}>
                     {calculation.notePoints.map((point) => (
                         <div key={point} style={{ fontSize: "12px", lineHeight: 1.5 }}>{point}</div>
                     ))}
